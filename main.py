@@ -4,7 +4,8 @@
 Draws one wordless comic illustration (1024x1024 PNG) with the Python
 standard library only: an orange tabby sits proudly, chin lifted and eyes
 looking anywhere but at the overturned flowerpot its paw is still resting
-on, with a muddy pawprint trail and blank evidence markers giving it away.
+on, with a muddy pawprint trail, a leaf still falling, and blank evidence
+markers giving it away. No text anywhere: the picture carries the joke.
 
 Usage: python3 main.py [flowerpot|coffee]   (default: flowerpot)
 Writes /output/entry.png when /output exists, else ./entry.png.
@@ -350,7 +351,9 @@ def scene_flowerpot(c):
                            26, 20, (244, 150, 178), 5, rot=t)
     c.outlined_ellipse(520, 842, 20, 17, (250, 205, 80), 5)
     c.leaf(756, 520, 62, 30, -2.4, (70, 160, 84))            # one leaf still falling
+    c.leaf(700, 452, 46, 24, -1.9, (92, 178, 100))           # and a second, higher up
     c.arc(640, 560, 60, 34, -2.6, -0.5, 6, (150, 128, 100))  # pot still rocking
+    c.arc(640, 552, 84, 46, -2.5, -0.6, 5, (176, 152, 120))  # fainter echo of the rock
     # broken shard + muddy pawprint trail back to the culprit
     c.outlined_poly([(928, 948), (986, 922), (974, 966)], (196, 102, 62), 6)
     pawprint(c, 452, 758, 0.5, (146, 104, 70), 0.85)         # soil print on the chest
