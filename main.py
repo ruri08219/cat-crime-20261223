@@ -4,8 +4,8 @@
 Draws one wordless comic illustration (1024x1024 PNG) with the Python
 standard library only: an orange tabby sits proudly, chin lifted and eyes
 looking anywhere but at the overturned flowerpot its paw is still resting
-on, with a muddy pawprint trail, a leaf still falling, and blank evidence
-markers giving it away. No text anywhere: the picture carries the joke.
+on, with a muddy pawprint trail, two leaves still falling, and blank
+evidence markers giving it away. No text anywhere: the joke is visual.
 
 Usage: python3 main.py [flowerpot|coffee]   (default: flowerpot)
 Writes /output/entry.png when /output exists, else ./entry.png.
